@@ -13770,9 +13770,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mailparser@npm:^3.15.7":
-  version: 3.15.7
-  resolution: "mailparser@npm:3.15.7"
+"mailparser@npm:^3.15.9":
+  version: 3.15.9
+  resolution: "mailparser@npm:3.15.9"
   dependencies:
     "@zone-eu/mailsplit": "npm:5.4.32"
     he: "npm:1.2.0"
@@ -13780,10 +13780,10 @@ __metadata:
     htmlparser2: "npm:10.1.0"
     libmime: "npm:5.6.5"
     linkify-it: "npm:6.1.2"
-    nodemailer: "npm:10.6.10"
+    nodemailer: "npm:11.1.0"
     punycode.js: "npm:2.3.1"
     tlds: "npm:1.261.0"
-  checksum: 10c0/4ded76919f5e3c5f28d17b97b68ee0a44274a70733563ffc149db8cc52539d3c7e9576e6003a8de9d35211c2e3efe575c9e4e5a60ed7ebe11883412eb4834ab8
+  checksum: 10c0/297e4cb581b9b9dc82b1419021272ddc56371bd2c73dc9daad509404ca067ad76a35fee7a0d71277d77882704cbf941133f2be04fdf6e0ea639aab98b5f592bf
   languageName: node
   linkType: hard
 
@@ -14533,17 +14533,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:10.6.10, nodemailer@npm:^10.6.10":
-  version: 10.6.10
-  resolution: "nodemailer@npm:10.6.10"
-  checksum: 10c0/ae9cc41dffb29615d6ba94500deb4d2625697b2295e066f64b4736e2e7536eca39b0cd1b5559d7ed1bc042a23aa87bd1f77bbc885a041afaad902fea1b61cbd0
-  languageName: node
-  linkType: hard
-
 "nodemailer@npm:10.6.7":
   version: 10.6.7
   resolution: "nodemailer@npm:10.6.7"
   checksum: 10c0/1934eda4d79a7c0767ef2a964bcd312eb1d38e578da4e29500935b029b5e146d7e8eb995f64b2305bae92156a063603d80b176ab352e355d31d5e45580851b06
+  languageName: node
+  linkType: hard
+
+"nodemailer@npm:11.1.0":
+  version: 11.1.0
+  resolution: "nodemailer@npm:11.1.0"
+  checksum: 10c0/aecd0e7b8418422b7ecf69bee6ae9165b533429b2878f49cc5751e45dec8634fbf47e2aa9307dd0ecddc2a6834003a6dc0fd955e5a2870880afcca7056ab863e
+  languageName: node
+  linkType: hard
+
+"nodemailer@npm:^10.6.10":
+  version: 10.6.10
+  resolution: "nodemailer@npm:10.6.10"
+  checksum: 10c0/ae9cc41dffb29615d6ba94500deb4d2625697b2295e066f64b4736e2e7536eca39b0cd1b5559d7ed1bc042a23aa87bd1f77bbc885a041afaad902fea1b61cbd0
   languageName: node
   linkType: hard
 
@@ -14992,7 +14999,7 @@ __metadata:
     koa-sslify: "npm:5.0.1"
     lib0: "npm:^0.2.121"
     lint-staged: "npm:^16.4.0"
-    mailparser: "npm:^3.15.7"
+    mailparser: "npm:^3.15.9"
     mammoth: "npm:^1.13.1"
     markdown-it: "npm:^14.3.4"
     markdown-it-container: "npm:^3.0.0"
