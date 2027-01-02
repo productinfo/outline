@@ -11897,13 +11897,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"https-proxy-agent@npm:^7.0.1, https-proxy-agent@npm:^7.0.6":
+"https-proxy-agent@npm:^7.0.1":
   version: 7.0.6
   resolution: "https-proxy-agent@npm:7.0.6"
   dependencies:
     agent-base: "npm:^7.1.2"
     debug: "npm:4"
   checksum: 10c0/f729219bc735edb621fa30e6e84e60ee5d00802b8247aac0d7b79b0bd6d4b3294737a337b93b86a0bd9e68099d031858a39260c976dc14cdbba238ba1f8779ac
+  languageName: node
+  linkType: hard
+
+"https-proxy-agent@npm:^7.0.7":
+  version: 7.0.7
+  resolution: "https-proxy-agent@npm:7.0.7"
+  dependencies:
+    agent-base: "npm:^7.1.2"
+    debug: "npm:4"
+  checksum: 10c0/b70ea3098269807f5a37910c42f5d67458570fcfbe2ea5ab402364491a7728fd6ea2de00927055c2cc8051c3bf108b65212f9893ffc0073c059844ccfd43cd4c
   languageName: node
   linkType: hard
 
@@ -14965,7 +14975,7 @@ __metadata:
     hot-shots: "npm:^12.1.0"
     http-errors: "npm:2.0.1"
     http-proxy-agent: "npm:^7.0.2"
-    https-proxy-agent: "npm:^7.0.6"
+    https-proxy-agent: "npm:^7.0.7"
     husky: "npm:^9.1.7"
     i18next: "npm:^22.5.1"
     i18next-fs-backend: "npm:^2.7.4"
